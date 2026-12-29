@@ -121,11 +121,9 @@ madison-solar-optimization/
 │
 ├── README.md
 │
-├── notebook/
-│   └── madison_solar_mip.ipynb
+├── madison_solar_mip.ipynb
 │
-└── presentation/
-    └── Madison_Solar_Final_Project.pptx
+└── Madison_Solar_Final_Project.pdf
 ```
 
 ### Project Files
